@@ -8,10 +8,10 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 | Vai | Thước đo | Lý do |
 |---|---|---|
-| Ứng viên ở tỉnh lân cận | … | … |
-| Trưởng phòng tuyển dụng | … | … |
-| Pháp chế | … | … |
-| Giám đốc vận hành | … | … |
+| Ứng viên ở tỉnh lân cận | EO | Được duyệt mở cơ hội việc làm, nên cần so tỷ lệ được mô hình duyệt giữa các nhóm trong số hồ sơ từng được nhân viên duyệt, vì người bị từ chối nhầm mất cơ hội đó. |
+| Trưởng phòng tuyển dụng | EOdds | Duyệt hồ sơ mở cơ hội việc làm, nên cần so cả hai loại sai lệch theo nhóm so với đánh giá của nhân viên, vì từ chối nhầm làm ứng viên mất cơ hội còn duyệt nhầm khiến đội tuyển dụng tốn công xử lý hồ sơ. |
+| Pháp chế | DI | Duyệt hồ sơ mở cơ hội việc làm, nên cần so tỷ lệ duyệt giữa các nhóm để phát hiện nhóm có thể chịu bất lợi khi quy trình sàng lọc loại họ nhiều hơn. |
+| Giám đốc vận hành | PP | Duyệt hồ sơ mở cơ hội đi tiếp trong tuyển dụng, nên cần so giữa các nhóm tỷ lệ hồ sơ được mô hình duyệt mà nhân viên cũng duyệt, vì các lượt duyệt nhầm làm đội vận hành tốn thời gian chuẩn bị tiếp nhận. |
 
 ## 1 · Giao thoa
 
