@@ -10,9 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV (thà
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | dpduc313 | | | Chu trình 1 (`bien-dai-dien.csv`), Lab 10 Phần A bước 1–5 (v1, chọn DI 0.80, v2 bỏ 5 biến, giải thích H00914, đề xuất `DUYET_CO_DIEU_KIEN`), mở và điều phối ticket `#1`–`#10` |
+| 1 | dpduc313 | Đậu Phúc Đức | 2A202603580 | Chu trình 1 (`bien-dai-dien.csv`), Lab 10 Phần A bước 1–5 (v1, chọn DI 0.80, v2 bỏ 5 biến, giải thích H00914, đề xuất `DUYET_CO_DIEU_KIEN`), mở và điều phối ticket `#1`–`#10` |
 | 2 | thangdktd | Nguyễn Hồng Thắng | 2A202603829 | Chu trình 2 (`tinh-tay.md`), Chu trình 3 (`thu-tu-choi.md`) |
-| 3 | VOX304 | | | Ticket `#1` (`model-card.md`), `#2` (`lab-10.md`), `#3`–`#7` (toàn bộ Lab 10 Phần B `tra-loi.md` + 7 tệp JSON `ket-qua/`), `#8` (nhập tài liệu Ngày 9 & DPIA Ngày 6), `#9` (Charter Ngày 10), `#10` (phiếu `checkpoint-2.md`) |
+| 3 | VOX304 | Võ Công Minh | 2A202603520 | Ticket `#1` (`model-card.md`), `#2` (`lab-10.md`), `#3`–`#7` (toàn bộ Lab 10 Phần B `tra-loi.md` + 7 tệp JSON `ket-qua/`), `#8` (nhập tài liệu Ngày 9 & DPIA Ngày 6), `#9` (Charter Ngày 10), `#10` (phiếu `checkpoint-2.md`) |
 | 4 | vinhnk2753-blip | Nguyễn Khánh Vinh | 2A202603390 | Đối chiếu độc lập toàn bộ Lab 10 Phần A & Phần B (chạy lại xác minh 7 tệp JSON tái lập khớp 100%, rà soát 12 đoạn fairness theatre), đồng bộ phân loại rủi ro A10 trên `model-card.md` & `checkpoint-2.md`, hoàn thiện `TEAM.md` và chạy tự kiểm nộp bài (`#10`) |
 
 ## Vai trong ba chu trình và Lab 10
