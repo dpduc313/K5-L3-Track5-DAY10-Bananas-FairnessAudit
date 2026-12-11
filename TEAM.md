@@ -14,6 +14,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV (thà
 | 2 | thangdktd | Nguyễn Hồng Thắng | 2A202603829 | Chu trình 2 (`tinh-tay.md`), Chu trình 3 (`thu-tu-choi.md`) |
 | 3 | VOX304 | Võ Công Minh | 2A202603520 | Ticket `#1` (`model-card.md`), `#2` (`lab-10.md`), `#3`–`#7` (toàn bộ Lab 10 Phần B `tra-loi.md` + 7 tệp JSON `ket-qua/`), `#8` (nhập tài liệu Ngày 9 & DPIA Ngày 6), `#9` (Charter Ngày 10), `#10` (phiếu `checkpoint-2.md`) |
 | 4 | vinhnk2753-blip | Nguyễn Khánh Vinh | 2A202603390 | Đối chiếu độc lập toàn bộ Lab 10 Phần A & Phần B (chạy lại xác minh 7 tệp JSON tái lập khớp 100%, rà soát 12 đoạn fairness theatre), đồng bộ phân loại rủi ro A10 trên `model-card.md` & `checkpoint-2.md`, hoàn thiện `TEAM.md` và chạy tự kiểm nộp bài (`#10`) |
+| 5 | congcoderht | Trương Việt Công | | Cùng @vinhnk2753-blip đối chiếu độc lập Lab 10 Phần A & Phần B (tái lập tệp `ket-qua/`, rà soát fairness theatre và kết quả LLM) và chạy tự kiểm nộp bài (`#10`) |
 
 ## Vai trong ba chu trình và Lab 10
 
@@ -21,11 +22,11 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Biến đại diện | @dpduc313 | @vinhnk2753-blip | @VOX304 |
-| Chu trình 2 · Đo công bằng | @thangdktd | @dpduc313 | @vinhnk2753-blip |
+| Chu trình 1 · Biến đại diện | @dpduc313 | @vinhnk2753-blip, @congcoderht | @VOX304 |
+| Chu trình 2 · Đo công bằng | @thangdktd | @dpduc313 | @vinhnk2753-blip, @congcoderht |
 | Chu trình 3 · Thư từ chối | @thangdktd | @VOX304 | @dpduc313 |
-| Lab 10 | @dpduc313, @VOX304 | @thangdktd, @vinhnk2753-blip | @VOX304, @vinhnk2753-blip |
-| Checkpoint 2 · người trình bày nếu được gọi | @dpduc313 | @VOX304 | @vinhnk2753-blip |
+| Lab 10 | @dpduc313, @VOX304 | @thangdktd, @vinhnk2753-blip, @congcoderht | @VOX304, @vinhnk2753-blip, @congcoderht |
+| Checkpoint 2 · người trình bày nếu được gọi | @dpduc313 | @VOX304 | @vinhnk2753-blip, @congcoderht |
 
 ## INDIVIDUAL
 
@@ -50,3 +51,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Rà soát độc lập toàn bộ Lab 10 Phần A và Phần B (chạy lại 5 script Phần B xác nhận 7 tệp JSON trong `ket-qua/` tái lập khớp 100%, kiểm tra đối chiếu 12 đoạn báo cáo nhà cung cấp và kết quả LLM), bổ sung đồng bộ phân loại rủi ro A10 (`EU CAO / VN THAP / CAP_3`) vào `model-card.md` và `checkpoint-2.md`, hoàn thiện `TEAM.md` và chạy tự kiểm toàn bộ gói Checkpoint 2 (`labkit` và `labkit --checkpoint-2`).
 - Điều học được: Báo cáo kiểm định "đẹp" rất dễ che giấu lỗi thiết kế như lược bỏ im lặng nhóm nhỏ dưới 2%, tinh chỉnh ngưỡng trên chính tập kiểm định, suy đoán giới tính từ tên hay chọn chỉ số sau khi xem kết quả; kiểm toán độc lập cần đối chiếu trực tiếp từng con số với mã nguồn và tệp kết quả tái lập.
+
+### @congcoderht
+
+- Việc đã làm:
+- Điều học được:
