@@ -22,16 +22,16 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 ## 2 · Rashomon
 
-- Số mô hình trong tập Rashomon: …
-- Số hồ sơ bị lật: …
-- Dải DI giới trong tập: …
-- Nếu là pháp chế, nhóm nói gì với câu "mô hình tốt nhất buộc phải như vậy": …
+- Số mô hình trong tập Rashomon: 7.
+- Số hồ sơ bị lật: 115 hồ sơ có quyết định khác nhau tùy mô hình trong tập.
+- Dải DI giới trong tập: 0.92–1.00.
+- Nếu là pháp chế, nhóm nói gì với câu "mô hình tốt nhất buộc phải như vậy": Với cùng bốn đặc trưng, các mô hình có độ chính xác gần nhau vẫn cho quyết định khác nhau. Hạt 15 đạt DI khu vực 0.98 so với 0.97 của hạt 11 có độ chính xác cao nhất. Cần đối chiếu phương án ít chênh lệch hơn và kiểm định lại trên dữ liệu độc lập trước khi chọn.
 
 ## 3 · Đường khiếu nại
 
-- Ở v1, nhóm khu vực phải thêm nhiều điểm nhất: …
-- Số điểm trung bình nhóm đó phải thêm: …
-- Ở v2 khoảng cách đó thay đổi thế nào, và vì sao vẫn còn dù v2 không dùng cột khu vực: …
+- Ở v1, nhóm khu vực phải thêm nhiều điểm nhất: TINH_LAN_CAN (n=132 hồ sơ bị từ chối).
+- Số điểm trung bình nhóm đó phải thêm: 13.42.
+- Ở v2 khoảng cách đó thay đổi thế nào, và vì sao vẫn còn dù v2 không dùng cột khu vực: Khoảng cách thu hẹp. TINH_LAN_CAN vẫn cần thêm nhiều nhất, 9.94 điểm (n=88), so với NOI_THANH 8.65 (n=191) và NGOAI_THANH 9.16 (n=159). Điểm kiểm tra và kinh nghiệm vẫn có thể phân bố khác nhau theo vùng, và tập hồ sơ bị từ chối cũng thay đổi giữa hai phiên bản. Đây là chênh lệch quan sát được, chưa xác định nguyên nhân riêng của từng đặc trưng. Ứng viên có thể thi lại hoặc bổ sung bằng chứng kinh nghiệm đã có.
 
 ## 4 · Thiếu nhân khẩu học
 
