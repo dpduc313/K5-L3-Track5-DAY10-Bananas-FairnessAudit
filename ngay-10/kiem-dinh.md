@@ -5,14 +5,14 @@
 
 ## 1. Mô hình gốc
 
-- Độ chính xác v1: …
-- Nhóm và chỉ số đáng lo nhất: …
+- Độ chính xác v1: 0.708
+- Nhóm và chỉ số đáng lo nhất: khu_vuc, nhóm TINH_LAN_CAN (n=192) có tỷ lệ duyệt 0.29 so với 0.60 của NOI_THANH (n=427) và NGOAI_THANH (n=358): DI 0.47, DP 0.32, EO 0.21. Nhóm tuổi cũng dưới ngưỡng: DI 0.78 (50 trở lên, n=40, nhóm nhỏ). Giới tính DI 0.85 nhưng EO 0.13 (Nữ n=122).
 
 ## 2. Chỉ số công bằng
 
-- Chỉ số chính (DP, DI, EO, EODDS hoặc PP): …
-- Ngưỡng chấp nhận: …
-- Vì sao chọn chỉ số này cho DriverFast: …
+- Chỉ số chính (DP, DI, EO, EODDS hoặc PP): DI
+- Ngưỡng chấp nhận: 0.80
+- Vì sao chọn chỉ số này cho DriverFast: đây là quyết định tuyển dụng, bị từ chối là mất cơ hội việc làm, nên đo trước hết tỷ lệ được duyệt giữa các nhóm theo quy tắc bốn phần năm. Nhãn `ket_qua` là quyết định cũ của nhân viên tuyển dụng, nên EO và PP tính theo nhãn đó có thể "đạt" chỉ vì mô hình lặp lại thiên lệch cũ; DI không dựa vào nhãn. Ngưỡng 0.80 áp cho cả giới tính, nhóm tuổi và khu vực; EO vẫn được theo dõi và ghi ở phần đánh đổi.
 
 ## 3. Giảm thiểu
 
