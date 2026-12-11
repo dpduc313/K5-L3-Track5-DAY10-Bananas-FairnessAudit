@@ -15,10 +15,10 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 ## 1 · Giao thoa
 
-- Ô thấp nhất ở v2: …
-- Impact ratio ô đó: …
-- Ô bị loại vì dưới 2% và tỷ lệ duyệt của ô ở v1: …
-- Khoảng tin cậy của ô thấp nhất ở v2 có đủ để kết luận bất lợi không, vì sao: …
+- Ô thấp nhất ở v2: Nữ × NOI_THANH (n=55).
+- Impact ratio ô đó: 0.72.
+- Ô bị loại vì dưới 2% và tỷ lệ duyệt của ô ở v1: Nữ × TINH_LAN_CAN (n=19, chiếm 1.94% hồ sơ) bị loại khỏi phép tính tỷ số vì dưới 2%. Tỷ lệ duyệt ở v1 là 0.32 (n=19).
+- Khoảng tin cậy của ô thấp nhất ở v2 có đủ để kết luận bất lợi không, vì sao: Ước lượng 0.72 thấp hơn 0.80, nhưng khoảng tin cậy 95% [0.45, 1.06] chứa 0.80. Cần thêm bằng chứng để kết luận bất lợi.
 
 ## 2 · Rashomon
 
@@ -35,9 +35,9 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 ## 4 · Thiếu nhân khẩu học
 
-- Cận dưới DI: …
-- Cận trên DI: …
-- DI chỉ trên người còn biết có đáng báo cáo một mình không, vì sao: …
+- Cận dưới DI: 0.82.
+- Cận trên DI: 1.00.
+- DI chỉ trên người còn biết có đáng báo cáo một mình không, vì sao: DI 0.94 chỉ tính trên phần có giới tính đã biết, trong khi 147 hồ sơ bị ẩn và bài mô phỏng chỉ cho biết tổng cộng có 15 hồ sơ nữ bị ẩn. Báo khoảng [0.82, 1.00] cùng giả định về tổng số này để phản ánh các cách phân bổ có thể có, không suy giới tính từng hồ sơ từ tên.
 
 ## 5 · Fairness theatre
 
