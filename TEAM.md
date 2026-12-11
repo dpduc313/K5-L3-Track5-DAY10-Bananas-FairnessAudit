@@ -14,7 +14,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV (thà
 | 2 | thangdktd | Nguyễn Hồng Thắng | 2A202603829 | Chu trình 2 (`tinh-tay.md`), Chu trình 3 (`thu-tu-choi.md`) |
 | 3 | VOX304 | Võ Công Minh | 2A202603520 | Ticket `#1` (`model-card.md`), `#2` (`lab-10.md`), `#3`–`#7` (toàn bộ Lab 10 Phần B `tra-loi.md` + 7 tệp JSON `ket-qua/`), `#8` (nhập tài liệu Ngày 9 & DPIA Ngày 6), `#9` (Charter Ngày 10), `#10` (phiếu `checkpoint-2.md`) |
 | 4 | vinhnk2753-blip | Nguyễn Khánh Vinh | 2A202603390 | Đối chiếu độc lập toàn bộ Lab 10 Phần A & Phần B (chạy lại xác minh 7 tệp JSON tái lập khớp 100%, rà soát 12 đoạn fairness theatre), đồng bộ phân loại rủi ro A10 trên `model-card.md` & `checkpoint-2.md`, hoàn thiện `TEAM.md` và chạy tự kiểm nộp bài (`#10`) |
-| 5 | congcoderht | Trương Việt Công | | Cùng @vinhnk2753-blip đối chiếu độc lập Lab 10 Phần A & Phần B (tái lập tệp `ket-qua/`, rà soát fairness theatre và kết quả LLM) và chạy tự kiểm nộp bài (`#10`) |
+| 5 | congcoderht | Trương Việt Công | 2A202603585 | Cùng @vinhnk2753-blip đối chiếu độc lập Lab 10 Phần A & Phần B (tái lập tệp `ket-qua/`, rà soát fairness theatre và kết quả LLM) và chạy tự kiểm nộp bài (`#10`) |
 
 ## Vai trong ba chu trình và Lab 10
 
