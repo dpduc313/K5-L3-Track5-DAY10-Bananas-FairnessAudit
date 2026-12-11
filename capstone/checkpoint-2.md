@@ -29,4 +29,4 @@ Hai dòng `CO` xác nhận các giá trị A10 có thể đối chiếu khớp n
 
 Nhãn huấn luyện vẫn là quyết định cũ của nhân viên tuyển dụng. EO và PP vì thế đo so với một chuẩn có thể đã thiên lệch. Nhóm từ 50 tuổi trở lên chỉ có n=40, nên cần thêm hồ sơ trước khi kết luận chênh lệch theo tuổi ổn định.
 
-Dòng `KHONG` trong bảng đánh dấu khoảng trống bằng chứng về tác hại của A10. Đánh giá tác động Ngày 9 dành cho A08, còn chỉ số chính của A10 được ghi trong model card và báo cáo kiểm định Ngày 10.
+Dòng `KHONG` trong bảng soát chéo là khoảng trống thật, nhóm chưa sửa kịp: tác hại và chỉ số công bằng chính của A10 chỉ có trong model card (DI ≥ 0.80 trên ba trục, theo dõi EO) và `ngay-10/kiem-dinh.md`. `so-dang-ky-ai.csv` và `xep-loai-rui-ro.csv` chưa ghi chỉ số này. Đánh giá tác động Ngày 9 làm cho A08 SafeScore nên chưa có tác hại của A10. Trước khi Ủy ban duyệt v2, Trưởng phòng Tuyển dụng tài xế cần lập đánh giá tác động riêng cho A10 và thêm chỉ số DI ngưỡng 0.80 vào sổ đăng ký, để ba nơi mang cùng một thông tin.
