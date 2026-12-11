@@ -6,7 +6,7 @@
 ## 1. Chi tiết mô hình
 
 - Tên, phiên bản, ngày: DriverFast (A10), v2, 11/12/2026.
-- Chủ hệ thống (chức danh nghiệp vụ): Trưởng phòng Tuyển dụng tài xế.
+- Chủ hệ thống (chức danh nghiệp vụ): Trưởng phòng Tuyển dụng tài xế
 - Loại mô hình và đặc trưng dùng: Hồi quy logistic với bốn đặc trưng `diem_bai_test`, `so_vi_pham`, `nam_kinh_nghiem`, `loai_xe`. Biện pháp `BO_BIEN` loại giới tính, tuổi, hôn nhân, khu vực và loại điện thoại khỏi đầu vào chấm điểm.
 
 ## 2. Mục đích sử dụng

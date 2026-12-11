@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 10
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm** Bananas
+- **Lớp** K5 · L3A
 - **Nhóm đọc chéo Checkpoint 2 của chúng tôi**
 
 ## Thành viên
