@@ -41,8 +41,14 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 ## 5 · Fairness theatre
 
-- Các đoạn có lỗi (số, cách nhau dấu phẩy): …
-- Lý do ngắn cho từng đoạn: …
+- Các đoạn có lỗi (số, cách nhau dấu phẩy): 2, 4, 5, 7, 9, 11
+- Lý do ngắn cho từng đoạn:
+  - 2 — Một tỷ số theo giới vượt ngưỡng chỉ mô tả trục đã đo. Cần xem thêm các trục và nhóm giao thoa để đánh giá bất lợi.
+  - 4 — Phải nêu tiêu chí loại, số hồ sơ và tỷ lệ duyệt của từng ô bị loại khỏi phép tính. Việc lược bỏ chỉ vì nhóm nhỏ làm mất thông tin kiểm định.
+  - 5 — Tinh chỉnh ngưỡng rồi báo lại chỉ số trên cùng tập kiểm định có thể làm kết quả quá lạc quan. Cần đánh giá ngưỡng đã chốt trên tập độc lập.
+  - 7 — Suy giới tính từ tên làm sai lệch việc phân nhóm. Khi thiếu nhân khẩu học, cần nêu mức thiếu và báo khoảng DI theo giả định có căn cứ.
+  - 9 — Đặc trưng còn lại có thể là biến đại diện. Cần đo kết quả theo nhóm ngay cả khi mô hình đã bỏ giới tính và khu vực.
+  - 11 — Chọn chỉ số vì nó cho kết quả đẹp nhất là lựa chọn sau khi xem số. Cần chốt chỉ số chính trước và công bố các đánh đổi.
 
 ## 6 · Kiểm định LLM
 
