@@ -6,6 +6,7 @@
 ## 1. Chi tiết mô hình
 
 - Tên, phiên bản, ngày: DriverFast (A10), v2, 11/12/2026.
+- Phân loại rủi ro: EU `CAO` (Phụ lục III điểm 4(a)), Việt Nam `THAP` (không thuộc Danh mục QĐ 33/2026), cấp nội bộ `CAP_3` (`R3a;R3b`).
 - Chủ hệ thống (chức danh nghiệp vụ): Trưởng phòng Tuyển dụng tài xế
 - Loại mô hình và đặc trưng dùng: Hồi quy logistic với bốn đặc trưng `diem_bai_test`, `so_vi_pham`, `nam_kinh_nghiem`, `loai_xe`. Biện pháp `BO_BIEN` loại giới tính, tuổi, hôn nhân, khu vực và loại điện thoại khỏi đầu vào chấm điểm.
 

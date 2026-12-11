@@ -20,7 +20,7 @@ Cùng một hệ thống phải mang cùng thông tin ở mọi nơi. Ghi giá t
 | Thông tin | danh-muc-ai.csv | xep-loai-rui-ro.csv | so-dang-ky-ai.csv | danh-gia-tac-dong.md | model-card.md | Khớp? |
 |---|---|---|---|---|---|---|
 | Chủ hệ thống | Trưởng phòng Tuyển dụng tài xế | Trưởng phòng Tuyển dụng tài xế (phụ trách tuân thủ) | Trưởng phòng Tuyển dụng tài xế | Đánh giá A08, thiếu trường chủ hệ thống A10 | Trưởng phòng Tuyển dụng tài xế | CO |
-| Mức rủi ro (bậc EU, mức Việt Nam, cấp nội bộ) | Tác động `CAO` trong danh mục | EU `CAO`, Việt Nam `THAP` | EU `CAO`, Việt Nam `THAP`, `CAP_3` | Đánh giá A08, thiếu phân loại A10 | Có phạm vi sử dụng và ngưỡng công bằng, thiếu phân loại rủi ro theo luật và cấp nội bộ | CO |
+| Mức rủi ro (bậc EU, mức Việt Nam, cấp nội bộ) | Tác động `CAO` trong danh mục | EU `CAO`, Việt Nam `THAP` | EU `CAO`, Việt Nam `THAP`, `CAP_3` | Đánh giá A08, thiếu phân loại A10 | EU `CAO`, Việt Nam `THAP`, `CAP_3` (mục 1) | CO |
 | Tác hại hay chỉ số công bằng chính | Ứng viên tài xế chịu ảnh hưởng từ đề xuất duyệt hoặc từ chối | Có nghĩa vụ quản trị rủi ro và giám sát con người, thiếu chỉ số công bằng chính | Đề xuất duyệt hay từ chối hồ sơ, thiếu chỉ số công bằng chính | Tác hại được đánh giá cho A08 SafeScore | DI ≥ 0.80 trên ba trục, theo dõi EO | KHONG |
 
 Hai dòng `CO` xác nhận các giá trị A10 có thể đối chiếu khớp nhau.

@@ -13,6 +13,7 @@
 - Độ chính xác và các số DI, EO, PP, TPR, tỷ lệ duyệt và cỡ nhóm được đối chiếu với [bảng v1](../ket-qua/v1-cong-bang.md) và [bảng v2](../ket-qua/v2-cong-bang.md).
 - Cách đọc các chỉ số và tác động của thiên lệch nhãn được đối chiếu với [bản tóm tắt của lab](../du-lieu/tom-tat-cong-bang-giai-thich.md). Các đề xuất về kinh nghiệm và nhãn lấy từ [báo cáo kiểm định, mục 5](kiem-dinh.md).
 - Ticket #2 ghi nhận việc dùng Claude Code để gợi ý cho Phần A. Trong lượt cập nhật này, Codex chạy lại các lệnh Phần A, đối chiếu kết quả và soạn phần ghi chép cùng model card.
+- Lượt rà soát cuối trước khi nộp Checkpoint 2 (`#10`, `@vinhnk2753-blip`): chạy lại toàn bộ 5 script Phần B (`giao_thoa.py`, `rashomon.py`, `khieu_nai.py`, `thieu_nhan_khau.py`, `kiem_dinh_llm.py`) xác nhận 7/7 tệp JSON trong `ket-qua/` tái lập khớp 100%, đồng bộ phân loại rủi ro A10 trên `model-card.md` và `checkpoint-2.md`, hoàn thiện `TEAM.md` và soát lại bằng `python -m labkit --checkpoint-2` (có hỗ trợ rà soát của trợ lý AI, mọi con số đã đối chiếu trực tiếp với `ket-qua/`).
 
 ## Phần B (40 điểm)
 
